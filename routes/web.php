@@ -11,6 +11,6 @@ Route::middleware('auth')->group(function () {
 
 // Guest Routes
 Route::middleware('guest')->group(function () {
-    Route::view('/', 'app')->name('app');
+    Route::view('/', 'auth.login')->name('login');
     Route::post('/login', [SessionsController::class, 'store']);
 });
